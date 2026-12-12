@@ -1,4 +1,4 @@
-# 🫁 Espirómetro clínico — ESP32-S3 + Venturi
+# 🫁 SpiroSense — Espirómetro clínico con ESP32-S3 y tubo Venturi
 
 ![ESP32-S3](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat&logo=espressif&logoColor=white) ![Arduino C++](https://img.shields.io/badge/Arduino%20C++-00979D?style=flat&logo=arduino&logoColor=white) ![HTML/JS](https://img.shields.io/badge/HTML/JS-E34F26?style=flat&logo=html5&logoColor=white) ![OpenSCAD](https://img.shields.io/badge/OpenSCAD-F9D72C?style=flat&logo=openscad&logoColor=white)
 
